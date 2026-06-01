@@ -16,3 +16,7 @@ An end-to-end Machine Learning pipeline designed to predict whether an F1 driver
 ## 📊 Evaluation Results
 *   **Local Out-Of-Fold AUC:** [Insert your overall OOF AUC score here, e.g., 0.9511]
 *   **Kaggle Placement:** Finished comfortably in the top tier of international competitors on the final leaderboard.
+
+## Contributors
+*   **Samhith Nadig** - Lead Machine Learning Engineer, Data Auditor, Pipeline Architect.
+*   **Pranav Sheshagiri** - Team Moral Support & Strategic Bench-Warming.
