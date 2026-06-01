@@ -14,5 +14,5 @@ An end-to-end Machine Learning pipeline designed to predict whether an F1 driver
 *   **Feature Engineering:** Target Encoding with Bayesian smoothing ($\alpha = 60.0$), Quantile Binning via KBinsDiscretizer, and Multi-Column Categorical Intersections.
 
 ## 📊 Evaluation Results
-*   **Local Out-Of-Fold AUC:** [Insert your overall OOF AUC score here, e.g., 0.9502]
+*   **Local Out-Of-Fold AUC:** [Insert your overall OOF AUC score here, e.g., 0.9511]
 *   **Kaggle Placement:** Finished comfortably in the top tier of international competitors on the final leaderboard.
